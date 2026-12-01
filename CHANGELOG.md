@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.4.2](https://github.com/phun-ky/arclace/compare/1.4.1...1.4.2) (2026-12-01)
+
+### Bug
+
+* **deps:** update cross-spawn to 7.1.2 for GHSA-ghv9-86vm-4v8m ([033cf7e](https://github.com/phun-ky/arclace/commit/033cf7eedef091d4f9517eaa85fd8310e46607ef))
+
 ## [1.4.1](https://github.com/phun-ky/arclace/compare/1.4.0...1.4.1) (2026-11-27)
 
 ### Tasks
