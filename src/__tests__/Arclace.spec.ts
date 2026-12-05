@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { afterEach, describe, it } from 'node:test';
 
-import { Connection } from '../Connection';
 import { Arclace, createConnections } from '../Arclace';
+import { Connection } from '../Connection';
 import { bezierPath } from '../utils/paths';
 
 import { box, place } from './helpers';
@@ -716,6 +716,7 @@ describe('autoUpdate', () => {
 
   it('observes connected elements while they are in use', (t) => {
     const observed = new Set<Element>();
+
     let disconnected = false;
 
     class FakeResizeObserver {
